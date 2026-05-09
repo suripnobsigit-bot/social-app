@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Chat</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<h3 id="target"></h3>
+<p id="status">⚪ Offline</p>
+
+<div id="chatBox"></div>
+
+<input id="msgText" placeholder="Tulis pesan...">
+<input type="file" id="imgFile">
+<button onclick="sendMsg()">Kirim</button>
+
+<br>
+<button onclick="startRec()">🎤 Record</button>
+<button onclick="sendLocation()">📍 Lokasi</button>
+
+<br><br>
+<a href="/pages/dashboard.html">⬅ Kembali</a>
+
+<script src="/socket.io/socket.io.js"></script>
+<script src="../js/chat.js"></script>
+</body>
+</html>
